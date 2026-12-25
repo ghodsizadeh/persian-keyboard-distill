@@ -1,0 +1,60 @@
+{"id": "nw_01", "task": "next_word", "context": "سلام خوبی", "prefix": "", "acceptable": ["چطوری", "چه", "عزیزم", "داداش", "رفیق"], "tags": ["colloquial", "greeting"], "notes": "Classic casual greeting continuation"}
+{"id": "nw_02", "task": "next_word", "context": "دارم میام", "prefix": "", "acceptable": ["خونه", "سمتت", "الان", "پایین", "بیرون"], "tags": ["colloquial", "daily"], "notes": "Everyday spoken movement phrase"}
+{"id": "nw_03", "task": "next_word", "context": "مرسی خیلی", "prefix": "", "acceptable": ["ممنون", "لطف", "زحمت", "خوب", "عالی"], "tags": ["colloquial", "politeness"], "notes": "Thank-you continuation"}
+{"id": "nw_04", "task": "next_word", "context": "ساعت چند", "prefix": "", "acceptable": ["می‌رسی", "بیایم", "بیام", "بریم", "میای", "شروع"], "tags": ["colloquial", "scheduling", "zwnj"], "notes": "Time scheduling question"}
+{"id": "nw_05", "task": "next_word", "context": "الان تو راهم تا پنج دقیقه دیگه", "prefix": "", "acceptable": ["می‌رسم", "میرسم", "اونجام", "میام"], "tags": ["colloquial", "daily", "zwnj"], "notes": "Arrival ETA in chat"}
+{"id": "nw_06", "task": "next_word", "context": "شبت", "prefix": "", "acceptable": ["بخیر", "خوش", "آروم"], "tags": ["colloquial", "greeting"], "notes": "Good night"}
+{"id": "nw_07", "task": "next_word", "context": "صبح", "prefix": "", "acceptable": ["بخیر", "زود", "به"], "tags": ["colloquial", "greeting"], "notes": "Good morning"}
+{"id": "nw_08", "task": "next_word", "context": "فردا می‌تونی", "prefix": "", "acceptable": ["بیای", "بریم", "زنگ", "کمک", "وقت"], "tags": ["colloquial", "scheduling", "zwnj"], "notes": "Checking availability"}
+{"id": "nw_09", "task": "next_word", "context": "بهت زنگ", "prefix": "", "acceptable": ["می‌زنم", "زدم", "بزنم", "میزنم"], "tags": ["colloquial", "daily", "zwnj"], "notes": "Calling someone"}
+{"id": "nw_10", "task": "next_word", "context": "لوکیشن بفرست", "prefix": "", "acceptable": ["بیام", "ببینم", "لطفاً", "لطفا", "برام"], "tags": ["colloquial", "daily"], "notes": "Asking for location"}
+{"id": "nw_11", "task": "next_word", "context": "با احترام، فایل پیوست", "prefix": "", "acceptable": ["ارسال", "تقدیم", "جهت", "خدمت"], "tags": ["formal", "work"], "notes": "Formal Persian work message"}
+{"id": "nw_12", "task": "next_word", "context": "لطفاً شماره کارتت رو", "prefix": "", "acceptable": ["بفرست", "بگو", "برام", "بده"], "tags": ["colloquial", "daily"], "notes": "Asking for card number"}
+{"id": "nw_13", "task": "next_word", "context": "شرمنده دیر", "prefix": "", "acceptable": ["جواب", "شد", "رسیدم", "اومدم", "دیدم"], "tags": ["colloquial", "politeness"], "notes": "Apologizing for delay"}
+{"id": "nw_14", "task": "next_word", "context": "غذا چی", "prefix": "", "acceptable": ["بخوریم", "سفارش", "بپزم", "درست", "می‌خوری"], "tags": ["colloquial", "daily"], "notes": "Asking about food"}
+{"id": "nw_15", "task": "next_word", "context": "جلسه امروز ساعت", "prefix": "", "acceptable": ["چند", "سه", "چهار", "ده", "یازده", "دوازده"], "tags": ["formal", "work"], "notes": "Work meeting time"}
+{"id": "nw_16", "task": "next_word", "context": "دمت", "prefix": "", "acceptable": ["گرم", "گرمه"], "tags": ["colloquial", "slang"], "notes": "Colloquial thanks"}
+{"id": "nw_17", "task": "next_word", "context": "خیلی خوشحال", "prefix": "", "acceptable": ["شدم", "می‌شم", "هستم", "میشم"], "tags": ["colloquial", "politeness"], "notes": "Glad to hear/see"}
+{"id": "nw_18", "task": "next_word", "context": "ببخشید مزاحم", "prefix": "", "acceptable": ["شدم", "شدیم", "می‌شم"], "tags": ["formal", "politeness"], "notes": "Polite apology"}
+{"id": "nw_19", "task": "next_word", "context": "منتظرت", "prefix": "", "acceptable": ["هستم", "می‌مونم", "موندم", "میشم"], "tags": ["colloquial", "daily"], "notes": "Waiting for you"}
+{"id": "nw_20", "task": "next_word", "context": "کجا قرار", "prefix": "", "acceptable": ["بذاریم", "بزاریم", "داریم", "هست"], "tags": ["colloquial", "scheduling"], "notes": "Where to meet"}
+{"id": "pc_01", "task": "prefix_completion", "context": "سلام خوبی", "prefix": "چط", "acceptable": ["چطوری", "چطور", "چطوره"], "tags": ["colloquial", "greeting"], "notes": "Partial word after greeting"}
+{"id": "pc_02", "task": "prefix_completion", "context": "الان", "prefix": "میخو", "acceptable": ["می‌خوام", "می‌خوای", "می‌خواد"], "tags": ["colloquial", "zwnj"], "notes": "User skipped ZWNJ; keyboard should restore proper ZWNJ"}
+{"id": "pc_03", "task": "prefix_completion", "context": "بهت", "prefix": "میگ", "acceptable": ["می‌گم", "می‌گه", "می‌گن"], "tags": ["colloquial", "zwnj"], "notes": "Colloquial verb with ZWNJ"}
+{"id": "pc_04", "task": "prefix_completion", "context": "امروز خیلی", "prefix": "خست", "acceptable": ["خسته‌ام", "خسته", "خستم"], "tags": ["colloquial", "daily", "zwnj"], "notes": "Tired expression"}
+{"id": "pc_05", "task": "prefix_completion", "context": "لطفاً برام", "prefix": "بفر", "acceptable": ["بفرست", "بفرستید", "بفرستی"], "tags": ["colloquial", "daily"], "notes": "Send it to me"}
+{"id": "pc_06", "task": "prefix_completion", "context": "شماره", "prefix": "تلف", "acceptable": ["تلفن", "تلفنت", "تلفنتون"], "tags": ["daily"], "notes": "Phone number"}
+{"id": "pc_07", "task": "prefix_completion", "context": "کی", "prefix": "میرس", "acceptable": ["می‌رسی", "می‌رسم", "می‌رسه"], "tags": ["colloquial", "zwnj"], "notes": "Arriving with ZWNJ"}
+{"id": "pc_08", "task": "prefix_completion", "context": "اصلاً", "prefix": "نمیف", "acceptable": ["نمی‌فهمم", "نمی‌فهمی", "نمی‌فهمه"], "tags": ["colloquial", "zwnj"], "notes": "Negative verb with ZWNJ"}
+{"id": "pc_09", "task": "prefix_completion", "context": "ممنون از", "prefix": "همک", "acceptable": ["همکاری", "همکاریتون", "همکاریت"], "tags": ["formal", "work"], "notes": "Thanks for cooperation"}
+{"id": "pc_10", "task": "prefix_completion", "context": "این", "prefix": "کتاب", "acceptable": ["کتاب‌ها", "کتاب", "کتابو", "کتابا"], "tags": ["zwnj", "daily"], "notes": "Plural/noun completion"}
+{"id": "pc_11", "task": "prefix_completion", "context": "تولدت", "prefix": "مبا", "acceptable": ["مبارک"], "tags": ["greeting", "daily"], "notes": "Happy birthday"}
+{"id": "pc_12", "task": "prefix_completion", "context": "خیلی", "prefix": "ممنو", "acceptable": ["ممنونم", "ممنون"], "tags": ["politeness", "daily"], "notes": "Thank you very much"}
+{"id": "pc_13", "task": "prefix_completion", "context": "تا الان", "prefix": "ندید", "acceptable": ["ندیدم", "ندیده", "ندیدمش"], "tags": ["colloquial", "daily"], "notes": "Haven't seen yet"}
+{"id": "pc_14", "task": "prefix_completion", "context": "فکر", "prefix": "میک", "acceptable": ["می‌کنم", "می‌کنی", "می‌کنه"], "tags": ["colloquial", "zwnj"], "notes": "I think (with ZWNJ)"}
+{"id": "pc_15", "task": "prefix_completion", "context": "قراره فردا", "prefix": "بری", "acceptable": ["بریم", "بری"], "tags": ["colloquial", "scheduling"], "notes": "Going tomorrow"}
+{"id": "pc_16", "task": "prefix_completion", "context": "بهترین", "prefix": "آرز", "acceptable": ["آرزوها", "آرزو"], "tags": ["formal", "greeting"], "notes": "Best wishes"}
+{"id": "pc_17", "task": "prefix_completion", "context": "می‌شه", "prefix": "دوبار", "acceptable": ["دوباره"], "tags": ["colloquial", "daily"], "notes": "Can you repeat/again"}
+{"id": "pc_18", "task": "prefix_completion", "context": "نتیجه رو", "prefix": "اطل", "acceptable": ["اطلاع"], "tags": ["formal", "work"], "notes": "Let me know the result"}
+{"id": "pc_19", "task": "prefix_completion", "context": "حالت", "prefix": "چطو", "acceptable": ["چطوره", "چطوری"], "tags": ["colloquial", "greeting"], "notes": "How are you"}
+{"id": "pc_20", "task": "prefix_completion", "context": "یه کم", "prefix": "صبر", "acceptable": ["صبر"], "tags": ["colloquial", "daily"], "notes": "Wait a bit"}
+{"id": "pg_01", "task": "pinglish_to_persian", "context": "", "prefix": "salam", "acceptable": ["سلام"], "tags": ["pinglish", "greeting"], "notes": "Most common Pinglish greeting"}
+{"id": "pg_02", "task": "pinglish_to_persian", "context": "سلام", "prefix": "khoobi", "acceptable": ["خوبی"], "tags": ["pinglish", "greeting"], "notes": "How are you"}
+{"id": "pg_03", "task": "pinglish_to_persian", "context": "سلام خوبی", "prefix": "chetori", "acceptable": ["چطوری"], "tags": ["pinglish", "colloquial"], "notes": "Colloquial Pinglish"}
+{"id": "pg_04", "task": "pinglish_to_persian", "context": "", "prefix": "mikham", "acceptable": ["می‌خوام"], "tags": ["pinglish", "colloquial", "zwnj"], "notes": "Pinglish verb requiring ZWNJ"}
+{"id": "pg_05", "task": "pinglish_to_persian", "context": "می‌خوام", "prefix": "beram", "acceptable": ["برم"], "tags": ["pinglish", "colloquial"], "notes": "I want to go"}
+{"id": "pg_06", "task": "pinglish_to_persian", "context": "", "prefix": "mersi", "acceptable": ["مرسی"], "tags": ["pinglish", "politeness"], "notes": "Thanks"}
+{"id": "pg_07", "task": "pinglish_to_persian", "context": "", "prefix": "mamnoon", "acceptable": ["ممنون"], "tags": ["pinglish", "politeness"], "notes": "Thank you"}
+{"id": "pg_08", "task": "pinglish_to_persian", "context": "", "prefix": "kojayi", "acceptable": ["کجایی"], "tags": ["pinglish", "colloquial"], "notes": "Where are you"}
+{"id": "pg_09", "task": "pinglish_to_persian", "context": "الان", "prefix": "miam", "acceptable": ["میام"], "tags": ["pinglish", "colloquial"], "notes": "I'm coming"}
+{"id": "pg_10", "task": "pinglish_to_persian", "context": "", "prefix": "farda", "acceptable": ["فردا"], "tags": ["pinglish", "daily"], "notes": "Tomorrow"}
+{"id": "pg_11", "task": "pinglish_to_persian", "context": "", "prefix": "emrooz", "acceptable": ["امروز"], "tags": ["pinglish", "daily"], "notes": "Today"}
+{"id": "pg_12", "task": "pinglish_to_persian", "context": "خیلی", "prefix": "khoshhal", "acceptable": ["خوشحال"], "tags": ["pinglish", "politeness"], "notes": "Happy"}
+{"id": "pg_13", "task": "pinglish_to_persian", "context": "", "prefix": "bebakhshid", "acceptable": ["ببخشید"], "tags": ["pinglish", "politeness"], "notes": "Excuse me / sorry"}
+{"id": "pg_14", "task": "pinglish_to_persian", "context": "", "prefix": "lotfan", "acceptable": ["لطفاً", "لطفا"], "tags": ["pinglish", "politeness"], "notes": "Please"}
+{"id": "pg_15", "task": "pinglish_to_persian", "context": "بهت", "prefix": "migam", "acceptable": ["می‌گم"], "tags": ["pinglish", "colloquial", "zwnj"], "notes": "I'll tell you (with ZWNJ)"}
+{"id": "pg_16", "task": "pinglish_to_persian", "context": "", "prefix": "nemidoonam", "acceptable": ["نمی‌دونم"], "tags": ["pinglish", "colloquial", "zwnj"], "notes": "I don't know (with ZWNJ)"}
+{"id": "pg_17", "task": "pinglish_to_persian", "context": "", "prefix": "khune", "acceptable": ["خونه"], "tags": ["pinglish", "colloquial"], "notes": "Home (variant spelling u/oo)"}
+{"id": "pg_18", "task": "pinglish_to_persian", "context": "برام", "prefix": "befrest", "acceptable": ["بفرست"], "tags": ["pinglish", "daily"], "notes": "Send for me"}
+{"id": "pg_19", "task": "pinglish_to_persian", "context": "", "prefix": "shabet", "acceptable": ["شبت"], "tags": ["pinglish", "greeting"], "notes": "Your night (good night)"}
+{"id": "pg_20", "task": "pinglish_to_persian", "context": "شبت", "prefix": "bekheir", "acceptable": ["بخیر"], "tags": ["pinglish", "greeting"], "notes": "Good night"}
